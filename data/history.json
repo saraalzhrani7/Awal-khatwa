@@ -3230,5 +3230,46 @@
    "grad": 7,
    "entry": 5
   }
+ },
+ {
+  "date": "2026-11-29",
+  "open": 27,
+  "total": 35,
+  "new": 2,
+  "newIds": [
+   "accenture-it-one-sap-mm-internship",
+   "accenture-it-one-sap-co-internship"
+  ],
+  "byCompany": {
+   "Lucidya": 5,
+   "Nahdi": 4,
+   "Salla": 3,
+   "JODAYN": 2,
+   "Accenture": 2,
+   "KPMG": 2,
+   "Ninja": 1,
+   "Syarah": 1,
+   "Gathern": 1,
+   "Motorola Solutions": 1,
+   "LAKEORA": 1,
+   "GE Vernova": 1,
+   "Tamara": 1,
+   "HALA": 1,
+   "Parsons": 1
+  },
+  "byField": {
+   "business": 13,
+   "tech": 6,
+   "finance": 2,
+   "engineering": 2,
+   "marketing": 2,
+   "product": 2
+  },
+  "byType": {
+   "internship": 9,
+   "coop": 8,
+   "grad": 6,
+   "entry": 4
+  }
  }
 ]

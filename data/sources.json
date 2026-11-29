@@ -1,5 +1,5 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "sources": [
   {
    "company": "تابي",
@@ -279,7 +279,7 @@
    "ats": "workday",
    "org": "private",
    "ok": true,
-   "kept": 0
+   "kept": 2
   },
   {
    "company": "بيكر هيوز",
@@ -327,7 +327,7 @@
    "ats": "workable",
    "org": "startup",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "company": "جاذر إن",
@@ -335,7 +335,7 @@
    "ats": "workable",
    "org": "startup",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "company": "جدين",
