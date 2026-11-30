@@ -3271,5 +3271,42 @@
    "grad": 6,
    "entry": 4
   }
+ },
+ {
+  "date": "2026-11-30",
+  "open": 26,
+  "total": 34,
+  "new": 0,
+  "newIds": [],
+  "byCompany": {
+   "Lucidya": 5,
+   "Nahdi": 4,
+   "Salla": 3,
+   "JODAYN": 2,
+   "Accenture": 2,
+   "KPMG": 2,
+   "Ninja": 1,
+   "Gathern": 1,
+   "Motorola Solutions": 1,
+   "LAKEORA": 1,
+   "GE Vernova": 1,
+   "Tamara": 1,
+   "HALA": 1,
+   "Parsons": 1
+  },
+  "byField": {
+   "business": 12,
+   "tech": 6,
+   "finance": 2,
+   "engineering": 2,
+   "marketing": 2,
+   "product": 2
+  },
+  "byType": {
+   "internship": 9,
+   "coop": 8,
+   "grad": 5,
+   "entry": 4
+  }
  }
 ]
