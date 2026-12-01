@@ -1,5 +1,5 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "sources": [
   {
    "company": "تابي",
@@ -22,8 +22,8 @@
    "companyEn": "HALA",
    "ats": "greenhouse",
    "org": "startup",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 1
   },
   {
    "company": "تمارا",
@@ -159,7 +159,7 @@
    "ats": "workable",
    "org": "startup",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "company": "أدري",

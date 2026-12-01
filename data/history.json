@@ -3308,5 +3308,45 @@
    "grad": 5,
    "entry": 4
   }
+ },
+ {
+  "date": "2026-12-01",
+  "open": 27,
+  "total": 35,
+  "new": 1,
+  "newIds": [
+   "mirai-transformation-intern-digital-workplace-process-improv"
+  ],
+  "byCompany": {
+   "Lucidya": 5,
+   "Nahdi": 4,
+   "Salla": 3,
+   "JODAYN": 2,
+   "Accenture": 2,
+   "KPMG": 2,
+   "Mirai": 1,
+   "Ninja": 1,
+   "Gathern": 1,
+   "Motorola Solutions": 1,
+   "LAKEORA": 1,
+   "GE Vernova": 1,
+   "Tamara": 1,
+   "HALA": 1,
+   "Parsons": 1
+  },
+  "byField": {
+   "business": 12,
+   "tech": 7,
+   "finance": 2,
+   "engineering": 2,
+   "marketing": 2,
+   "product": 2
+  },
+  "byType": {
+   "internship": 10,
+   "coop": 8,
+   "grad": 5,
+   "entry": 4
+  }
  }
 ]
