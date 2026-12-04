@@ -3385,5 +3385,44 @@
    "grad": 5,
    "entry": 4
   }
+ },
+ {
+  "date": "2026-12-04",
+  "open": 25,
+  "total": 33,
+  "new": 1,
+  "newIds": [
+   "foodics-foodics-recruitment-day-field-sales-representative"
+  ],
+  "byCompany": {
+   "Lucidya": 5,
+   "Nahdi": 4,
+   "Salla": 3,
+   "KPMG": 2,
+   "JODAYN": 2,
+   "Mirai": 1,
+   "Foodics": 1,
+   "Ninja": 1,
+   "Gathern": 1,
+   "Motorola Solutions": 1,
+   "LAKEORA": 1,
+   "GE Vernova": 1,
+   "Tamara": 1,
+   "Parsons": 1
+  },
+  "byField": {
+   "business": 12,
+   "tech": 5,
+   "marketing": 3,
+   "engineering": 2,
+   "product": 2,
+   "finance": 1
+  },
+  "byType": {
+   "coop": 8,
+   "internship": 7,
+   "entry": 5,
+   "grad": 5
+  }
  }
 ]
