@@ -3424,5 +3424,40 @@
    "entry": 5,
    "grad": 5
   }
+ },
+ {
+  "date": "2026-12-05",
+  "open": 23,
+  "total": 31,
+  "new": 0,
+  "newIds": [],
+  "byCompany": {
+   "Lucidya": 5,
+   "Nahdi": 4,
+   "Salla": 3,
+   "KPMG": 2,
+   "JODAYN": 2,
+   "Mirai": 1,
+   "Foodics": 1,
+   "Ninja": 1,
+   "Gathern": 1,
+   "LAKEORA": 1,
+   "GE Vernova": 1,
+   "Tamara": 1
+  },
+  "byField": {
+   "business": 11,
+   "tech": 5,
+   "marketing": 3,
+   "product": 2,
+   "finance": 1,
+   "engineering": 1
+  },
+  "byType": {
+   "coop": 8,
+   "internship": 6,
+   "entry": 5,
+   "grad": 4
+  }
  }
 ]
