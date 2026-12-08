@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "sources": [
   {
    "company": "تابي",
@@ -278,7 +278,7 @@
    "companyEn": "Accenture",
    "ats": "workday",
    "org": "private",
-   "ok": false,
+   "ok": true,
    "kept": 0
   },
   {
@@ -294,7 +294,7 @@
    "companyEn": "GE Vernova",
    "ats": "workday",
    "org": "private",
-   "ok": false,
+   "ok": true,
    "kept": 0
   },
   {
@@ -310,7 +310,7 @@
    "companyEn": "HPE",
    "ats": "workday",
    "org": "private",
-   "ok": false,
+   "ok": true,
    "kept": 0
   },
   {
@@ -318,8 +318,8 @@
    "companyEn": "Motorola Solutions",
    "ats": "workday",
    "org": "private",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 1
   },
   {
    "company": "سيارة",
