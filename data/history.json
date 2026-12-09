@@ -3569,5 +3569,39 @@
    "entry": 4,
    "grad": 4
   }
+ },
+ {
+  "date": "2026-12-09",
+  "open": 22,
+  "total": 30,
+  "new": 0,
+  "newIds": [],
+  "byCompany": {
+   "Nahdi": 5,
+   "Lucidya": 5,
+   "Salla": 3,
+   "JODAYN": 2,
+   "Foodics": 1,
+   "Syarah": 1,
+   "Mirai": 1,
+   "Ninja": 1,
+   "Motorola Solutions": 1,
+   "LAKEORA": 1,
+   "Tamara": 1
+  },
+  "byField": {
+   "business": 8,
+   "tech": 5,
+   "marketing": 4,
+   "engineering": 2,
+   "product": 2,
+   "finance": 1
+  },
+  "byType": {
+   "coop": 8,
+   "internship": 6,
+   "entry": 4,
+   "grad": 4
+  }
  }
 ]
