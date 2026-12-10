@@ -3603,5 +3603,44 @@
    "entry": 4,
    "grad": 4
   }
+ },
+ {
+  "date": "2026-12-10",
+  "open": 25,
+  "total": 33,
+  "new": 3,
+  "newIds": [
+   "lucid-motors-jr-autonomous-maintenance-technician",
+   "lucid-motors-jr-maintenance-technician",
+   "lucid-motors-jr-manufacturing-technician"
+  ],
+  "byCompany": {
+   "Nahdi": 5,
+   "Lucidya": 5,
+   "Lucid Motors": 3,
+   "Salla": 3,
+   "JODAYN": 2,
+   "Foodics": 1,
+   "Syarah": 1,
+   "Mirai": 1,
+   "Ninja": 1,
+   "Motorola Solutions": 1,
+   "LAKEORA": 1,
+   "Tamara": 1
+  },
+  "byField": {
+   "business": 9,
+   "tech": 5,
+   "engineering": 4,
+   "marketing": 4,
+   "product": 2,
+   "finance": 1
+  },
+  "byType": {
+   "coop": 8,
+   "entry": 7,
+   "internship": 6,
+   "grad": 4
+  }
  }
 ]
