@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "sources": [
   {
    "company": "تابي",
@@ -39,7 +39,7 @@
    "ats": "workable",
    "org": "startup",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "company": "سلة",
@@ -286,7 +286,7 @@
    "companyEn": "Baker Hughes",
    "ats": "workday",
    "org": "private",
-   "ok": false,
+   "ok": true,
    "kept": 0
   },
   {
@@ -294,7 +294,7 @@
    "companyEn": "GE Vernova",
    "ats": "workday",
    "org": "private",
-   "ok": false,
+   "ok": true,
    "kept": 0
   },
   {
