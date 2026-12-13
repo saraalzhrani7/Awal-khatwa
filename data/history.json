@@ -3710,5 +3710,41 @@
    "internship": 6,
    "grad": 4
   }
+ },
+ {
+  "date": "2026-12-13",
+  "open": 25,
+  "total": 33,
+  "new": 1,
+  "newIds": [
+   "lucid-motors-jr-paint-technician"
+  ],
+  "byCompany": {
+   "Nahdi": 5,
+   "Lucidya": 5,
+   "Lucid Motors": 4,
+   "Salla": 3,
+   "JODAYN": 2,
+   "Syarah": 1,
+   "Mirai": 1,
+   "Ninja": 1,
+   "Motorola Solutions": 1,
+   "LAKEORA": 1,
+   "Tamara": 1
+  },
+  "byField": {
+   "business": 10,
+   "tech": 5,
+   "engineering": 4,
+   "marketing": 3,
+   "product": 2,
+   "finance": 1
+  },
+  "byType": {
+   "coop": 8,
+   "entry": 7,
+   "internship": 6,
+   "grad": 4
+  }
  }
 ]
