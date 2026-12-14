@@ -3746,5 +3746,41 @@
    "internship": 6,
    "grad": 4
   }
+ },
+ {
+  "date": "2026-12-14",
+  "open": 26,
+  "total": 34,
+  "new": 1,
+  "newIds": [
+   "ninja-internal-communications-trainee"
+  ],
+  "byCompany": {
+   "Nahdi": 5,
+   "Lucidya": 5,
+   "Lucid Motors": 4,
+   "Salla": 3,
+   "Ninja": 2,
+   "JODAYN": 2,
+   "Syarah": 1,
+   "Mirai": 1,
+   "Motorola Solutions": 1,
+   "LAKEORA": 1,
+   "Tamara": 1
+  },
+  "byField": {
+   "business": 11,
+   "tech": 5,
+   "engineering": 4,
+   "marketing": 3,
+   "product": 2,
+   "finance": 1
+  },
+  "byType": {
+   "coop": 8,
+   "entry": 7,
+   "internship": 6,
+   "grad": 5
+  }
  }
 ]
