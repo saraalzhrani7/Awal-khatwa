@@ -3782,5 +3782,42 @@
    "internship": 6,
    "grad": 5
   }
+ },
+ {
+  "date": "2026-12-15",
+  "open": 27,
+  "total": 35,
+  "new": 2,
+  "newIds": [
+   "lucid-motors-jr-repair-technician",
+   "accenture-it-one-sap-mm-internship"
+  ],
+  "byCompany": {
+   "Lucid Motors": 5,
+   "Nahdi": 5,
+   "Lucidya": 5,
+   "Salla": 3,
+   "Ninja": 2,
+   "JODAYN": 2,
+   "Syarah": 1,
+   "Mirai": 1,
+   "Accenture": 1,
+   "LAKEORA": 1,
+   "Tamara": 1
+  },
+  "byField": {
+   "business": 12,
+   "tech": 6,
+   "engineering": 3,
+   "marketing": 3,
+   "product": 2,
+   "finance": 1
+  },
+  "byType": {
+   "entry": 8,
+   "coop": 8,
+   "internship": 6,
+   "grad": 5
+  }
  }
 ]
