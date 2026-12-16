@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "sources": [
   {
    "company": "تابي",
@@ -230,7 +230,7 @@
    "companyEn": "KAUST",
    "ats": "successfactors",
    "org": "semi",
-   "ok": true,
+   "ok": false,
    "kept": 0
   },
   {
@@ -278,15 +278,15 @@
    "companyEn": "Accenture",
    "ats": "workday",
    "org": "private",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0
   },
   {
    "company": "بيكر هيوز",
    "companyEn": "Baker Hughes",
    "ats": "workday",
    "org": "private",
-   "ok": false,
+   "ok": true,
    "kept": 0
   },
   {
@@ -318,7 +318,7 @@
    "companyEn": "Motorola Solutions",
    "ats": "workday",
    "org": "private",
-   "ok": true,
+   "ok": false,
    "kept": 0
   },
   {
