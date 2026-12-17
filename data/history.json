@@ -3853,5 +3853,41 @@
    "internship": 6,
    "grad": 5
   }
+ },
+ {
+  "date": "2026-12-17",
+  "open": 27,
+  "total": 35,
+  "new": 1,
+  "newIds": [
+   "foodics-field-sales-representative-recruitment"
+  ],
+  "byCompany": {
+   "Lucid Motors": 5,
+   "Nahdi": 5,
+   "Lucidya": 5,
+   "Salla": 3,
+   "Ninja": 2,
+   "JODAYN": 2,
+   "Foodics": 1,
+   "Syarah": 1,
+   "Mirai": 1,
+   "LAKEORA": 1,
+   "Tamara": 1
+  },
+  "byField": {
+   "business": 12,
+   "tech": 5,
+   "marketing": 4,
+   "engineering": 3,
+   "product": 2,
+   "finance": 1
+  },
+  "byType": {
+   "entry": 9,
+   "coop": 8,
+   "grad": 5,
+   "internship": 5
+  }
  }
 ]
