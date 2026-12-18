@@ -3889,5 +3889,41 @@
    "grad": 5,
    "internship": 5
   }
+ },
+ {
+  "date": "2026-12-18",
+  "open": 27,
+  "total": 35,
+  "new": 1,
+  "newIds": [
+   "baker-hughes-junior-field-service-specialist-instrumentation"
+  ],
+  "byCompany": {
+   "Lucid Motors": 5,
+   "Nahdi": 5,
+   "Lucidya": 5,
+   "Salla": 3,
+   "Ninja": 2,
+   "JODAYN": 2,
+   "Syarah": 1,
+   "Mirai": 1,
+   "LAKEORA": 1,
+   "Tamara": 1,
+   "Baker Hughes": 1
+  },
+  "byField": {
+   "business": 12,
+   "tech": 5,
+   "engineering": 4,
+   "marketing": 3,
+   "product": 2,
+   "finance": 1
+  },
+  "byType": {
+   "entry": 9,
+   "coop": 8,
+   "grad": 5,
+   "internship": 5
+  }
  }
 ]
