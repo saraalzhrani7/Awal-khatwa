@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "sources": [
   {
    "company": "تابي",
@@ -31,7 +31,7 @@
    "ats": "greenhouse",
    "org": "startup",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "company": "فودكس",
@@ -270,7 +270,7 @@
    "companyEn": "PwC Middle East",
    "ats": "workday",
    "org": "private",
-   "ok": false,
+   "ok": true,
    "kept": 0
   },
   {
@@ -302,7 +302,7 @@
    "companyEn": "Parsons",
    "ats": "workday",
    "org": "private",
-   "ok": false,
+   "ok": true,
    "kept": 0
   },
   {

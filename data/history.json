@@ -3959,5 +3959,41 @@
    "grad": 5,
    "internship": 5
   }
+ },
+ {
+  "date": "2026-12-20",
+  "open": 28,
+  "total": 36,
+  "new": 1,
+  "newIds": [
+   "tamara-customer-care-advisor-tamheer"
+  ],
+  "byCompany": {
+   "Lucid Motors": 5,
+   "Nahdi": 5,
+   "Lucidya": 5,
+   "Salla": 3,
+   "Tamara": 2,
+   "Ninja": 2,
+   "JODAYN": 2,
+   "Syarah": 1,
+   "Mirai": 1,
+   "LAKEORA": 1,
+   "Baker Hughes": 1
+  },
+  "byField": {
+   "business": 13,
+   "tech": 5,
+   "engineering": 4,
+   "marketing": 3,
+   "product": 2,
+   "finance": 1
+  },
+  "byType": {
+   "entry": 9,
+   "coop": 8,
+   "grad": 6,
+   "internship": 5
+  }
  }
 ]
