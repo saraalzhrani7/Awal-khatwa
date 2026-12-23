@@ -4063,5 +4063,42 @@
    "grad": 5,
    "internship": 5
   }
+ },
+ {
+  "date": "2026-12-23",
+  "open": 27,
+  "total": 35,
+  "new": 2,
+  "newIds": [
+   "lucid-motors-jr-underbody-sealer-manual-application-technici",
+   "lucidya-ai-ops-engineer"
+  ],
+  "byCompany": {
+   "Lucid Motors": 6,
+   "Lucidya": 5,
+   "Nahdi": 5,
+   "Tamara": 2,
+   "Ninja": 2,
+   "JODAYN": 2,
+   "Salla": 2,
+   "Syarah": 1,
+   "Mirai": 1,
+   "LAKEORA": 1
+  },
+  "byField": {
+   "business": 14,
+   "engineering": 3,
+   "marketing": 3,
+   "tech": 3,
+   "product": 2,
+   "data": 1,
+   "finance": 1
+  },
+  "byType": {
+   "entry": 9,
+   "coop": 8,
+   "grad": 5,
+   "internship": 5
+  }
  }
 ]
