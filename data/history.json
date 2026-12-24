@@ -4100,5 +4100,41 @@
    "grad": 5,
    "internship": 5
   }
+ },
+ {
+  "date": "2026-12-24",
+  "open": 28,
+  "total": 36,
+  "new": 1,
+  "newIds": [
+   "lucid-motors-jr-metal-finisher"
+  ],
+  "byCompany": {
+   "Lucid Motors": 7,
+   "Lucidya": 5,
+   "Nahdi": 5,
+   "Tamara": 2,
+   "Ninja": 2,
+   "JODAYN": 2,
+   "Salla": 2,
+   "Syarah": 1,
+   "Mirai": 1,
+   "LAKEORA": 1
+  },
+  "byField": {
+   "business": 15,
+   "engineering": 3,
+   "marketing": 3,
+   "tech": 3,
+   "product": 2,
+   "data": 1,
+   "finance": 1
+  },
+  "byType": {
+   "entry": 10,
+   "coop": 8,
+   "grad": 5,
+   "internship": 5
+  }
  }
 ]
