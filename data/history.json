@@ -4174,5 +4174,40 @@
    "coop": 6,
    "internship": 6
   }
+ },
+ {
+  "date": "2026-12-26",
+  "open": 28,
+  "total": 36,
+  "new": 0,
+  "newIds": [],
+  "byCompany": {
+   "Lucid Motors": 7,
+   "Lucidya": 5,
+   "Nahdi": 3,
+   "Tamara": 2,
+   "Ninja": 2,
+   "JODAYN": 2,
+   "Salla": 2,
+   "Syarah": 1,
+   "Mirai": 1,
+   "LAKEORA": 1,
+   "Parsons": 1,
+   "Motorola Solutions": 1
+  },
+  "byField": {
+   "business": 16,
+   "engineering": 4,
+   "tech": 3,
+   "marketing": 2,
+   "product": 2,
+   "data": 1
+  },
+  "byType": {
+   "entry": 10,
+   "grad": 6,
+   "coop": 6,
+   "internship": 6
+  }
  }
 ]
