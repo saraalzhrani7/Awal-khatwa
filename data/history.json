@@ -4209,5 +4209,45 @@
    "coop": 6,
    "internship": 6
   }
+ },
+ {
+  "date": "2026-12-27",
+  "open": 30,
+  "total": 38,
+  "new": 2,
+  "newIds": [
+   "gathern-tamheer-opportunity-human-capital",
+   "gathern-tamheer-opportunity-legal"
+  ],
+  "byCompany": {
+   "Lucid Motors": 7,
+   "Lucidya": 5,
+   "Nahdi": 3,
+   "Gathern": 2,
+   "Tamara": 2,
+   "Ninja": 2,
+   "JODAYN": 2,
+   "Salla": 2,
+   "Syarah": 1,
+   "Mirai": 1,
+   "LAKEORA": 1,
+   "Parsons": 1,
+   "Motorola Solutions": 1
+  },
+  "byField": {
+   "business": 17,
+   "engineering": 4,
+   "tech": 3,
+   "marketing": 2,
+   "product": 2,
+   "cyber": 1,
+   "data": 1
+  },
+  "byType": {
+   "entry": 10,
+   "grad": 8,
+   "coop": 6,
+   "internship": 6
+  }
  }
 ]
