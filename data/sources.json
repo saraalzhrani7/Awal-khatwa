@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "sources": [
   {
    "company": "تابي",
@@ -247,7 +247,7 @@
    "ats": "oracle",
    "org": "private",
    "ok": true,
-   "kept": 3
+   "kept": 0
   },
   {
    "company": "لوسد",
@@ -270,7 +270,7 @@
    "companyEn": "PwC Middle East",
    "ats": "workday",
    "org": "private",
-   "ok": true,
+   "ok": false,
    "kept": 0
   },
   {
