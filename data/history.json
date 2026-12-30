@@ -4321,5 +4321,42 @@
    "internship": 6,
    "coop": 3
   }
+ },
+ {
+  "date": "2026-12-30",
+  "open": 26,
+  "total": 34,
+  "new": 2,
+  "newIds": [
+   "lucid-motors-jr-sealer-manual-application-autonomous-technic",
+   "lucid-motors-jr-sealer-manual-application-technician-paint"
+  ],
+  "byCompany": {
+   "Lucid Motors": 9,
+   "Lucidya": 5,
+   "Gathern": 2,
+   "Tamara": 2,
+   "Ninja": 2,
+   "Salla": 2,
+   "Syarah": 1,
+   "Mirai": 1,
+   "JODAYN": 1,
+   "LAKEORA": 1
+  },
+  "byField": {
+   "business": 15,
+   "engineering": 3,
+   "tech": 2,
+   "marketing": 2,
+   "product": 2,
+   "cyber": 1,
+   "data": 1
+  },
+  "byType": {
+   "entry": 12,
+   "grad": 6,
+   "internship": 5,
+   "coop": 3
+  }
  }
 ]

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "sources": [
   {
    "company": "تابي",
@@ -255,7 +255,7 @@
    "ats": "greenhouse",
    "org": "private",
    "ok": true,
-   "kept": 7
+   "kept": 9
   },
   {
    "company": "كي بي إم جي",
@@ -286,7 +286,7 @@
    "companyEn": "Baker Hughes",
    "ats": "workday",
    "org": "private",
-   "ok": false,
+   "ok": true,
    "kept": 0
   },
   {
@@ -302,7 +302,7 @@
    "companyEn": "Parsons",
    "ats": "workday",
    "org": "private",
-   "ok": false,
+   "ok": true,
    "kept": 0
   },
   {
@@ -310,7 +310,7 @@
    "companyEn": "HPE",
    "ats": "workday",
    "org": "private",
-   "ok": false,
+   "ok": true,
    "kept": 0
   },
   {
@@ -318,7 +318,7 @@
    "companyEn": "Motorola Solutions",
    "ats": "workday",
    "org": "private",
-   "ok": false,
+   "ok": true,
    "kept": 0
   },
   {
