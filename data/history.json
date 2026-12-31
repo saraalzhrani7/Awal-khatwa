@@ -4358,5 +4358,46 @@
    "internship": 5,
    "coop": 3
   }
+ },
+ {
+  "date": "2026-12-31",
+  "open": 29,
+  "total": 37,
+  "new": 3,
+  "newIds": [
+   "elm-coop-trainee",
+   "accenture-it-one-sap-mm-internship",
+   "ge-vernova-early-career-trainee-commissioning-engineer"
+  ],
+  "byCompany": {
+   "Lucid Motors": 9,
+   "Lucidya": 5,
+   "Gathern": 2,
+   "Tamara": 2,
+   "Ninja": 2,
+   "Salla": 2,
+   "Elm": 1,
+   "Syarah": 1,
+   "Mirai": 1,
+   "JODAYN": 1,
+   "Accenture": 1,
+   "LAKEORA": 1,
+   "GE Vernova": 1
+  },
+  "byField": {
+   "business": 16,
+   "engineering": 4,
+   "tech": 3,
+   "marketing": 2,
+   "product": 2,
+   "cyber": 1,
+   "data": 1
+  },
+  "byType": {
+   "entry": 12,
+   "grad": 7,
+   "internship": 6,
+   "coop": 4
+  }
  }
 ]

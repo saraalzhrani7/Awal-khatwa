@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "sources": [
   {
    "company": "تابي",
@@ -199,7 +199,7 @@
    "ats": "successfactors",
    "org": "semi",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "company": "أرامكو",
@@ -279,7 +279,7 @@
    "ats": "workday",
    "org": "private",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "company": "بيكر هيوز",
@@ -294,15 +294,15 @@
    "companyEn": "GE Vernova",
    "ats": "workday",
    "org": "private",
-   "ok": false,
-   "kept": 0
+   "ok": true,
+   "kept": 1
   },
   {
    "company": "بارسونز",
    "companyEn": "Parsons",
    "ats": "workday",
    "org": "private",
-   "ok": true,
+   "ok": false,
    "kept": 0
   },
   {
@@ -318,7 +318,7 @@
    "companyEn": "Motorola Solutions",
    "ats": "workday",
    "org": "private",
-   "ok": true,
+   "ok": false,
    "kept": 0
   },
   {
