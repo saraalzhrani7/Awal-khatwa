@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "sources": [
   {
    "company": "تابي",
@@ -270,7 +270,7 @@
    "companyEn": "PwC Middle East",
    "ats": "workday",
    "org": "private",
-   "ok": false,
+   "ok": true,
    "kept": 0
   },
   {
@@ -279,7 +279,7 @@
    "ats": "workday",
    "org": "private",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "company": "بيكر هيوز",
@@ -294,8 +294,8 @@
    "companyEn": "GE Vernova",
    "ats": "workday",
    "org": "private",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0
   },
   {
    "company": "بارسونز",
