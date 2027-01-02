@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "sources": [
   {
    "company": "تابي",
@@ -79,7 +79,7 @@
    "ats": "workable",
    "org": "startup",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "company": "نعناع",
@@ -278,7 +278,7 @@
    "companyEn": "Accenture",
    "ats": "workday",
    "org": "private",
-   "ok": true,
+   "ok": false,
    "kept": 0
   },
   {
@@ -286,7 +286,7 @@
    "companyEn": "Baker Hughes",
    "ats": "workday",
    "org": "private",
-   "ok": true,
+   "ok": false,
    "kept": 0
   },
   {
@@ -310,7 +310,7 @@
    "companyEn": "HPE",
    "ats": "workday",
    "org": "private",
-   "ok": true,
+   "ok": false,
    "kept": 0
   },
   {

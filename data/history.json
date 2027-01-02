@@ -4435,5 +4435,41 @@
    "internship": 5,
    "coop": 4
   }
+ },
+ {
+  "date": "2027-01-02",
+  "open": 27,
+  "total": 35,
+  "new": 0,
+  "newIds": [],
+  "byCompany": {
+   "Lucid Motors": 9,
+   "Lucidya": 5,
+   "Gathern": 2,
+   "Tamara": 2,
+   "Salla": 2,
+   "Elm": 1,
+   "Ninja": 1,
+   "Syarah": 1,
+   "Mirai": 1,
+   "JODAYN": 1,
+   "LAKEORA": 1,
+   "GE Vernova": 1
+  },
+  "byField": {
+   "business": 15,
+   "engineering": 4,
+   "tech": 2,
+   "marketing": 2,
+   "product": 2,
+   "cyber": 1,
+   "data": 1
+  },
+  "byType": {
+   "entry": 12,
+   "grad": 7,
+   "internship": 5,
+   "coop": 3
+  }
  }
 ]
